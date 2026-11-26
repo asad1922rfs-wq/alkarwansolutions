@@ -222,6 +222,26 @@
       "source": "/blog-industrial-water-storage.html",
       "destination": "/industrial-water-storage-tanks-uae-labour-camps-factories/",
       "permanent": true
+    },
+    {
+      "source": "/blog-cylindrical-vs-rectangular-tanks.html",
+      "destination": "/cylindrical-vs-rectangular-water-tanks-uae/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-water-tank-leak-repair.html",
+      "destination": "/water-tank-leak-repair-uae/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-water-tank-accessories.html",
+      "destination": "/water-tank-accessories-guide-uae/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-villa-water-tank-guide.html",
+      "destination": "/villa-water-tank-guide-uae/",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -492,6 +512,38 @@
     {
       "source": "/rooftop-water-tanks-buildings-uae/",
       "destination": "/blog-rooftop-water-tanks"
+    },
+    {
+      "source": "/cylindrical-vs-rectangular-water-tanks-uae",
+      "destination": "/blog-cylindrical-vs-rectangular-tanks"
+    },
+    {
+      "source": "/cylindrical-vs-rectangular-water-tanks-uae/",
+      "destination": "/blog-cylindrical-vs-rectangular-tanks"
+    },
+    {
+      "source": "/water-tank-leak-repair-uae",
+      "destination": "/blog-water-tank-leak-repair"
+    },
+    {
+      "source": "/water-tank-leak-repair-uae/",
+      "destination": "/blog-water-tank-leak-repair"
+    },
+    {
+      "source": "/water-tank-accessories-guide-uae",
+      "destination": "/blog-water-tank-accessories"
+    },
+    {
+      "source": "/water-tank-accessories-guide-uae/",
+      "destination": "/blog-water-tank-accessories"
+    },
+    {
+      "source": "/villa-water-tank-guide-uae",
+      "destination": "/blog-villa-water-tank-guide"
+    },
+    {
+      "source": "/villa-water-tank-guide-uae/",
+      "destination": "/blog-villa-water-tank-guide"
     }
   ]
 }
